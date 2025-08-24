@@ -16,7 +16,7 @@ export default function NoteListItem({
     note.priority === "Low"
       ? "border-l-green-500"
       : note.priority === "Medium"
-      ? "border-l-orange-500"
+      ? "border-l-yellow-500"
       : "border-l-red-500";
 
   return (

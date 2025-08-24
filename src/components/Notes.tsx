@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 
 import { Card, CardContent } from "@/components/ui/card";
 import NoteForm from "@/components/NoteForm";
@@ -7,7 +7,14 @@ import NoteList from "@/components/NoteList";
 import { type Note } from "@/types";
 
 export default function Notes() {
-  const [notes, setNotes] = useState<Note[]>([]);
+  const [notes, setNotes] = useState<Note[]>(() => {
+    const data = localStorage.getItem("notes");
+    return data ? JSON.parse(data) : [];
+  });
+
+  useEffect(() => {
+    localStorage.setItem("notes", JSON.stringify(notes));
+  }, [notes]);
 
   const handleAddNote = (note: Note) => {
     setNotes((notes) => [...notes, note]);

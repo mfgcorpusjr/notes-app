@@ -78,7 +78,7 @@ export default function NoteForm({ onAddNote }: NoteFormProps) {
               </SelectTrigger>
               <SelectContent>
                 <SelectItem value="Low">🟢 Low</SelectItem>
-                <SelectItem value="Medium">🟠 Medium</SelectItem>
+                <SelectItem value="Medium">🟡 Medium</SelectItem>
                 <SelectItem value="High">🔴 High</SelectItem>
               </SelectContent>
             </Select>
