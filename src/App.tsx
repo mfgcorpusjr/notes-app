@@ -1,3 +1,9 @@
+import Notes from "@/components/Notes";
+
 export default function App() {
-  return <div>App</div>;
+  return (
+    <main className="p-8">
+      <Notes />
+    </main>
+  );
 }
